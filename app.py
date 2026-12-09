@@ -12,7 +12,7 @@ import streamlit as st
 import yfinance as yf
 
 
-APP_BRAND = "SP Trading"
+APP_BRAND = "SP Trading Special"
 
 st.set_page_config(
     page_title=f"{APP_BRAND} — Daily Stock Data Explorer",
